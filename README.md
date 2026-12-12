@@ -1,5 +1,19 @@
 # VerbatimRAG with online clustering
 
+## Project results site
+
+The report results are published as an MkDocs site. Preview it locally with:
+
+```bash
+python -m pip install -r docs/requirements.txt
+python -m mkdocs serve
+```
+
+The GitHub Actions workflow in `.github/workflows/pages.yml` builds and deploys
+the site on pushes to `main` (or through manual workflow dispatch). In the
+repository settings, set **Pages → Build and deployment → Source** to **GitHub
+Actions**.
+
 ## Environment Setup
 
 Create and activate the conda environment:
